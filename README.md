@@ -123,6 +123,7 @@ C++通用框架和库
 *   [tiny-dnn](https://github.com/tiny-dnn/tiny-dnn): C++11中的无依赖项的深度学习框架，只有头文件。
 *   [Veles](https://github.com/Samsung/veles): 用于快速深度学习应用开发的分布式平台。
 *   [Kaldi](https://github.com/kaldi-asr/kaldi): 语音识别工具包。
+*   [nndeploy](https://github.com/nndeploy/nndeploy): 一款简单易用和高性能的AI部署框架。
 
 ### 异步事件循环
 
