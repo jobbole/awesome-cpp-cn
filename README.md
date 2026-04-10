@@ -5,6 +5,7 @@
 中文版由`开源前哨`和`CPP开发者`微信公号团队维护更新，在 GitHub 已有近`4400 Star`，欢迎在 Github 上关注。
 
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=jobbole_awesome-cpp-cn) - Follow developers on GitHub and see what repos they star. Like a social feed for repo discovery.
 ### 本项目的参与者
 
 - 维护者: `开源前哨`和`CPP开发者`微信公号团队。 「开源前哨」会定期在知乎专栏分享最新、有趣和热门的开源项目，每个项目都有详细的介绍和示例。传送门: <https://www.zhihu.com/column/c_1317124962785062912>
