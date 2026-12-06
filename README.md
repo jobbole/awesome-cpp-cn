@@ -119,6 +119,7 @@ C++通用框架和库
 *   [PyTorch](https://github.com/pytorch/pytorch): 具有强大CPU加速功能，包含张量和动态神经网络的Python库。
 *   [Recast/Detour](https://github.com/recastnavigation/recastnavigation): （3D）导航网格生成器和路径查找，主要用于游戏。
 *   [TensorFlow](https://github.com/tensorflow/tensorflow): 使用数据流图进行数值计算的开源软件库。
+*   [arxiv-preprints-research-mcp](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Open MCP server for searching arXiv preprints by author, category, and paper ID. ([GitHub](https://github.com/theluckystrike/arxiv-preprints-research-mcp))
 *   [CNTK](https://github.com/Microsoft/CNTK): Microsoft Cognitive Toolkit (CNTK)，开源的深度学习工具库。
 *   [tiny-dnn](https://github.com/tiny-dnn/tiny-dnn): C++11中的无依赖项的深度学习框架，只有头文件。
 *   [Veles](https://github.com/Samsung/veles): 用于快速深度学习应用开发的分布式平台。
