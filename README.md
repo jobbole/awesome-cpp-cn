@@ -696,6 +696,7 @@ C++通用框架和库
 *   [Restbed](https://github.com/corvusoft/restbed): C++ 11异步RESTful框架。
 *   [Restinio](https://github.com/Stiffstream/restinio): 只有头文件的C++ 14库，为您提供嵌入式HTTP / Websocket服务器。
 *   [c-ares](https://github.com/c-ares/c-ares): 用于异步DNS请求的C库。
+*   [cnetmod](https://github.com/banderzhm/cnetmod): 跨平台 C++23 Modules 异步网络引擎与全栈协议库（io_uring/IOCP/kqueue），原生支持 HTTP/1.1–3、WebSocket、gRPC、异步数据库与 ORM、分库分表、Kafka、MQTT、Raft。[MIT]
 *   [cpp-httplib](https://github.com/yhirose/cpp-httplib): 单文件的C++ 11 HTTP / HTTPS服务器库，只包含头文件。
 *   [cpp-netlib](http://cpp-netlib.org/): 高级网络编程的开源库集合。
 *   [cpp-netlib/uri](https://github.com/cpp-netlib/uri): C++的URI解析器/生成器库，与RFC 3986和RFC 3987兼容。
